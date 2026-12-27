@@ -358,6 +358,18 @@
           </tr>
 
           <tr>
+            <td>JetBrains IDEs (IntelliJ IDEA and others)</td>
+
+            <td>Syntax highlighting, validation, code completion,
+            documentation, custom macros, structure view. This is a commercial plugin with a
+            free trial.</td>
+
+            <td><link
+            xlink:href="https://plugins.jetbrains.com/plugin/23685-flexible-freemarker">Flexible
+            Freemarker on the JetBrains Marketplace</link></td>
+          </tr>
+
+          <tr>
             <td>Kate and KWrite (tried with Kate 2.5.10 and 3.2)</td>
 
             <td>Syntax highlighting</td>
